@@ -1,0 +1,15 @@
+{
+  "name": "playwright-flaky-poc",
+  "version": "1.0.0",
+  "description": "Playwright Flaky Test Quarantine & Smart Retry POC — HumanEvolution QA Pipeline",
+  "scripts": {
+    "test": "playwright test",
+    "test:ci": "playwright test --reporter=github",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
